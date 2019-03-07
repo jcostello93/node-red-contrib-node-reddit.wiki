@@ -1,13 +1,22 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
 [Config](#config)
-[Stream](#config)
-[Get](#config)
-[Create](#config)
-[Reply](#config)
-[Search](#config)
-[Edit](#config)
-[Config](#config)
+
+[Stream](#stream)
+
+[Get](#get)
+
+[Create](#create)
+
+[Reply](#reply)
+
+[Search](#search)
+
+[Edit](#edit)
+
+[Delete](#delete)
+
+[React](#config)
 
 ### Config
 
