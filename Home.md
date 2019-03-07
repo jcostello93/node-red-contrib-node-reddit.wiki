@@ -57,6 +57,16 @@ There are 3 ways to provide authentication:
 <dd>the standard error of the command.</dd>
 </dl>
 
+### Details
+<p>Exclude the "r/" when entering your <code>subreddit</code>. "r/<code>subreddit</code>" will be 
+used for the display name if <code>name</code> is left empty.
+</p>
+<p>"u/<code>credentials.username</code>" will be used for the display name if <code>name</code> is left empty.
+</p>
+<p>The <code>timeout</code> will stop the stream after the desired number of seconds.
+If left blank, the stream will continue until the node is deleted from the flow, an error is thrown,
+or node-RED is shutdown.
+</p>
 ## Get
 
 ## Create
