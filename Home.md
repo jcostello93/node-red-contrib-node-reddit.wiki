@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/jcostello93/node-red-contrib-node-reddit/blob/master/screenshots/nodes.png">
+<img align="right" width="80%" height="auto" src="https://github.com/jcostello93/node-red-contrib-node-reddit/blob/master/screenshots/nodes.png">
 
 
 Welcome to the node-red-contrib-node-reddit wiki!
