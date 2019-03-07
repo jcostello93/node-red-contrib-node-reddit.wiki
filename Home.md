@@ -30,16 +30,16 @@ There are 3 ways to provide authentication:
 <dl class="message-properties">
 <dt>credentials 
 <dd> your reddit credentials.</dd>
-<dt class="optional">name <span class="property-type">string</span></dt>
+<dt class="optional">name 
 <dd> the name of this node.</dd>
-<dt>stream <span class="property-type">selection</span></dt>
+<dt>stream 
 <dd> choose comments, submissions, or PMs.</dd>
-<dt>subreddit <span class="property-type">string</span></dt>
+<dt>subreddit 
 <dd> the subreddit to stream (unused for PMs).</dd>
-<dt>filter <span class="property-type">selection</span></dt>
+<dt>filter 
 <dd> choose which type of messages to stream from Inbox</dd>
-<dt class="optional">mark as read <span class="property-type">checkbox</span></dt>
-<dt class="optional">timeout <span class="property-type">number</span></dt>
+<dt class="optional">mark as read 
+<dt class="optional">timeout 
 <dd> the length of time to stream in seconds.</dd>
 </dl>
 
