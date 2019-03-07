@@ -1,6 +1,7 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
-##### Table of Contents 
+#### Table of Contents 
+##### Nodes
 1. [Config](#config)  
 1. [Stream](#stream)  
 1. [Get](#get)  
@@ -10,6 +11,10 @@ Welcome to the node-red-contrib-node-reddit wiki!
 1. [Edit](#edit)  
 1. [Delete](#delete)  
 1. [React](#config)
+
+##### Dynamically populating fields
+
+##### References
 
 ## Config
 
