@@ -12,7 +12,7 @@ Welcome to the node-red-contrib-node-reddit wiki!
 1. [Delete](#delete)  
 1. [React](#config)
 
-##### Dynamically populating fields
+##### [Dynamically populating fields](#dynamically-populating-fields)
 
 ##### References
 
@@ -380,3 +380,8 @@ used for the display name if <code>name</code> is left empty.
 #### Populating fields
 <p>All text input properties may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
 <p>For example, if the target <code>content_id</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>content_id</code> field.</p>
+
+# Dynamically populating fields
+For all nodes other than config and stream, all text fields may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.
+
+For example, let's say you're getting hot submissions from a subreddit using the get node. If the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.
