@@ -198,7 +198,7 @@ used for the display name if <code>name</code> is left empty.
 <p>For example, if the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.</p>
 
 ## Reply
-###Inputs
+### Inputs
 <dl class="message-properties">
 <dt>type
 </dt>
@@ -232,6 +232,35 @@ used for the display name if <code>name</code> is left empty.
 
 ## Search
 
+### Inputs
+<dl class="message-properties">
+<dt>subreddit
+</dt>
+<dd> the subreddit to be searched </dd>
+<dt>query
+</dt>
+<dd> the search query</dd>
+<dt>time
+</dt>
+<dd> the time range of the search results </dd>
+<dt>sort
+</dt>
+<dd> the sort filter for the results </dd>
+</dl>
+
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>payload 
+<dd> details of the submission. </dd>
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
+
 ### Outputs
 #### Standard output
 <dl class="message-properties">
@@ -244,6 +273,15 @@ used for the display name if <code>name</code> is left empty.
 <dt>payload 
 <dd>the standard error of the command.</dd>
 </dl>
+
+### Details
+#### Prefixes
+<p>Exclude the "r/" when entering a <code>subreddit</code> and the "u/" when entering a <code>user</code></p>
+
+#### Populating fields
+<p><code>content_id</code> and <code>text</code> may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
+<p>For example, if the target <code>query</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>query</code> field.</p>
+
 
 ## Edit
 
