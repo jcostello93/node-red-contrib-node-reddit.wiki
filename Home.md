@@ -120,12 +120,15 @@ or node-RED is shutdown.
 ### Details
 #### Prefixes
 <p>Exclude the "r/" when entering a <code>subreddit</code> and the "u/" when entering a <code>user</code></p>
+
 #### Populating fields
 <p>All text input properties may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
 <p>For example, if the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.</p>
+
 #### Comments
 <p>When a subreddit is the source, the newest comments from the subreddit are retrieved.</p>
 <p>When a submission is the source, a comment tree is retrieved, broken up by the parent comments. Replies to these comments, if any, will be in <code>msg.payload.replies</code>.</p>
+
 #### Fetch all
 <p>
 The <code>fetch_all</code> property is only accessible when retrieving comments or submissions from a user, your own PMs, or comments from a submission. 
