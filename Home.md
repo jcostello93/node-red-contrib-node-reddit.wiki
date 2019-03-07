@@ -12,4 +12,4 @@ There are 3 ways to provide authentication:
 2. Refresh token: For long-term access. Visit [here](https://not-an-aardvark.github.io/reddit-oauth-helper/) to generate a token.
 3. Access token: For short-term access. Expires in one hour. Visit [here](https://not-an-aardvark.github.io/reddit-oauth-helper/) to generate a token.
 
-[create an anchor](#anchors-in-markdown)
+[config](#config)
