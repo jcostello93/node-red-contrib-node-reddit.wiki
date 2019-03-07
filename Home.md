@@ -285,11 +285,23 @@ used for the display name if <code>name</code> is left empty.
 
 ## Edit
 
+### Inputs
+<dl class="message-properties">
+<dt>content_id
+</dt>
+<dd> the Reddit id of the content to be edited. </dd>
+<dt>type
+</dt>
+<dd> the type of the content to be edited. </dd>
+<dt>text<span class="property-type">string</span></dt>
+<dd> the edited content. </dd>
+</dl>
+
 ### Outputs
 #### Standard output
 <dl class="message-properties">
 <dt>payload 
-<dd> details of the edited comment, submission, or PM.</dd>
+<dd> details of the edited comment or submission.</dd>
 </dl>
 
 #### Standard error
@@ -298,13 +310,40 @@ used for the display name if <code>name</code> is left empty.
 <dd>the standard error of the command.</dd>
 </dl>
 
+### Details
+#### Ownership
+<p>You can only edit your own Reddit content.</p>
+
+#### Populating fields
+<p>All text input properties may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
+<p>For example, if the target <code>content_id</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>content_id</code> field.</p>
+
 ## Delete
+
+### Inputs
+<dl class="message-properties">
+<dt>content_id
+</dt>
+<dd> the Reddit id of the content to be deleted. </dd>
+<dt>type
+</dt>
+<dd> the type of the content to be deleted. </dd>
+</dl>
 
 ### Outputs
 #### Standard output
 <dl class="message-properties">
 <dt>none
 </dl>
+
+### Details
+#### Ownership
+<p>You can only delete your own Reddit content.</p>
+
+#### Populating fields
+<p>All text input properties may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
+<p>For example, if the target <code>content_id</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>content_id</code> field.</p>
+    
 
 #### Standard error
 <dl class="message-properties">
@@ -313,6 +352,15 @@ used for the display name if <code>name</code> is left empty.
 </dl>
 
 ## React
+### Inputs
+<dl class="message-properties">
+<dt>content_id
+</dt>
+<dd> the Reddit id of the content. </dd>
+<dt>type
+</dt>
+<dd> the type of the content. </dd>
+</dl>
 
 ### Outputs
 #### Standard output
@@ -326,4 +374,7 @@ used for the display name if <code>name</code> is left empty.
 <dd>the standard error of the command.</dd>
 </dl>
 
-
+### Details
+#### Populating fields
+<p>All text input properties may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
+<p>For example, if the target <code>content_id</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>content_id</code> field.</p>
