@@ -1,7 +1,7 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
+##### Table of Contents 
 [Config](#config)
-
 [Stream](#stream)
 
 [Get](#get)
