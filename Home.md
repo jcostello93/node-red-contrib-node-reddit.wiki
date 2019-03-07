@@ -45,12 +45,12 @@ There are 3 ways to provide authentication:
 </dl>
 
 ### Outputs
-        1. Standard output
+        #### Standard output
           <dl class="message-properties">
             <dt>payload 
             <dd> details of the comment, submission, or PM.</dd>
           </dl>
-        2. Standard error
+        #### Standard error
           <dl class="message-properties">
             <dt>payload 
             <dd>the standard error of the command.</dd>
