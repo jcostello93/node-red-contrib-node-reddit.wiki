@@ -1,15 +1,15 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
 ##### Table of Contents 
-[Config](#config)  
-[Stream](#stream)  
-[Get](#get)  
-[Create](#create)  
-[Reply](#reply)  
-[Search](#search)  
-[Edit](#edit)  
-[Delete](#delete)  
-[React](#config)
+1. [Config](#config)  
+1. [Stream](#stream)  
+1. [Get](#get)  
+1. [Create](#create)  
+1. [Reply](#reply)  
+1. [Search](#search)  
+1. [Edit](#edit)  
+1. [Delete](#delete)  
+1. [React](#config)
 
 ### Config
 
