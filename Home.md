@@ -24,20 +24,20 @@ There are 3 ways to provide authentication:
 * _Refresh token:_ For long-term access. Visit here to generate a token.
 * _Access token:_ For short-term access. Expires in one hour. Visit here to generate a token
 
-### Stream
+## Stream
 
-### Get
+## Get
 
-### Create
+## Create
 
-### Reply
+## Reply
 
-### Search
+## Search
 
-### Edit
+## Edit
 
-### Delete
+## Delete
 
-### React
+## React
 
 
