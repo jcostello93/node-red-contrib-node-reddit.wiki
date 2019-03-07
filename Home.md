@@ -39,6 +39,7 @@ There are 3 ways to provide authentication:
 <dt>filter 
 <dd> choose which type of messages to stream from Inbox</dd>
 <dt class="optional">mark as read 
+<dd> option to mark incoming PMs as read</dd>
 <dt class="optional">timeout 
 <dd> the length of time to stream in seconds.</dd>
 </dl>
