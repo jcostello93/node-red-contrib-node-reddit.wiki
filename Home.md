@@ -142,9 +142,9 @@ If set to <code>false</code>, the limit option will determine the number of list
 
 ## Create
 
-### Inputs<
+### Inputs
 <dl class="message-properties">
-<dt>credentials <
+<dt>credentials
 <dd> your reddit credentials.</dd>
 <dt class="optional">name 
 <dd> the name of this node.</dd>
@@ -167,6 +167,30 @@ If set to <code>false</code>, the limit option will determine the number of list
 <dt>message 
 <dd> the mesage of a PM.</dd>
 </dl>
+
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>payload 
+<dd> the name of the new listing</dd>
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
+
+### Details
+<p>Exclude the "r/" when entering your <code>subreddit</code>. "r/<code>subreddit</code>" will be 
+used for the display name if <code>name</code> is left empty.
+</p>
+<p>Exclude the "u/" when entering your <code>recipient</code>. "u/<code>recipient</code>" will be
+used for the display name if <code>name</code> is left empty.
+</p>
+<p>
+Properties can also be set using mustache syntax of the <code>msg.payload</code>. 
+</p>
 
 ## Reply
 
