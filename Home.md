@@ -12,7 +12,7 @@ Welcome to the node-red-contrib-node-reddit wiki!
 1. [Delete](#delete)  
 1. [React](#config)
 
-[[https://github.com/jcostello93/node-red-contrib-node-reddit/blob/master/screenshots/nodes.png]]
+<img align="right" src="https://github.com/jcostello93/node-red-contrib-node-reddit/blob/master/screenshots/nodes.png">
 
 
 **[Dynamically populating fields](#dynamically-populating-fields)**
