@@ -1,6 +1,6 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
-[config](#config}
+[config](#config)
 
 ### Config
 
