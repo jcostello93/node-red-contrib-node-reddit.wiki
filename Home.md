@@ -32,6 +32,7 @@ There are 3 ways to provide authentication:
 * _Access token:_ For short-term access. Expires in one hour. Visit here to generate a token
 
 ## Stream
+Stream submissions and comments from a subreddit or PMs from your inbox.
 
 ### Inputs
 <dl class="message-properties">
