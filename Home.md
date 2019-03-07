@@ -1,7 +1,7 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
 #### Table of Contents 
-[Nodes](#nodes)
+**[Nodes](#nodes)**
 1. [Config](#config)  
 1. [Stream](#stream)  
 1. [Get](#get)  
@@ -12,9 +12,9 @@ Welcome to the node-red-contrib-node-reddit wiki!
 1. [Delete](#delete)  
 1. [React](#config)
 
-[Dynamically populating fields](#dynamically-populating-fields)
+**[Dynamically populating fields](#dynamically-populating-fields)**
 
-References
+**[References](#references)**
 
 # Nodes
 
@@ -385,3 +385,8 @@ used for the display name if <code>name</code> is left empty.
 For all nodes other than config and stream, all text fields may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.
 
 For example, let's say you're getting hot submissions from a subreddit using the get node. If the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.
+
+# References
+* [Reddit API docs](https://www.reddit.com/dev/api/)
+* [Snoowrap docs](https://not-an-aardvark.github.io/snoowrap/) 
+* [Node-RED docs](https://nodered.org/docs/)
