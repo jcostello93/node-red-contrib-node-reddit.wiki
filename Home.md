@@ -16,6 +16,8 @@ Welcome to the node-red-contrib-node-reddit wiki!
 
 ##### References
 
+# Nodes
+
 ## Config
 
 Authentication for the Reddit API
