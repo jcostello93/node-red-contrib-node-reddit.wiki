@@ -198,6 +198,37 @@ used for the display name if <code>name</code> is left empty.
 <p>For example, if the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.</p>
 
 ## Reply
+###Inputs
+<dl class="message-properties">
+<dt>type
+</dt>
+<dd> the type of content to be replied to </dd>
+<dt>content_id
+</dt>
+<dd> the id of the Reddit content to be replied to</dd>
+<dt>text
+</dt>
+<dd> the body of the response </dd>
+</dl>
+
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>payload 
+<dd> details of the comment, submission, or PM.</dd>
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
+
+### Details
+#### Populating fields
+<p><code>content_id</code> and <code>text</code> may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
+<p>For example, if the target <code>content_id</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>content_id</code> field.</p>
+
 
 ## Search
 
