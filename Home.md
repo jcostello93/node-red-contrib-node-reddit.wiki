@@ -11,11 +11,11 @@ Welcome to the node-red-contrib-node-reddit wiki!
 1. [Delete](#delete)  
 1. [React](#config)
 
-### Config
+## Config
 
 Authentication for the Reddit API
 
-## Details
+### Details
 To create a Reddit app and obtain its Client ID and Client Secret, log in to your Reddit account and visit this link.
 
 There are 3 ways to provide authentication:
