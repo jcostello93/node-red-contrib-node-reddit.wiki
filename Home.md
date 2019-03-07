@@ -1,6 +1,6 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
-![nodes](/screenshots/nodes.png?raw=true "nodes")
+[[https://github.com/jcostello93/node-red-contrib-node-reddit/blob/master/screenshots/nodes.png]]
 
 #### Table of Contents 
 **[Nodes](#nodes)**
