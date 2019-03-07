@@ -1,5 +1,8 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
+<img align="right" src="https://github.com/jcostello93/node-red-contrib-node-reddit/blob/master/screenshots/nodes.png">
+
+
 #### Table of Contents 
 **[Nodes](#nodes)**
 1. [Config](#config)  
@@ -11,8 +14,6 @@ Welcome to the node-red-contrib-node-reddit wiki!
 1. [Edit](#edit)  
 1. [Delete](#delete)  
 1. [React](#config)
-
-<img align="right" src="https://github.com/jcostello93/node-red-contrib-node-reddit/blob/master/screenshots/nodes.png">
 
 
 **[Dynamically populating fields](#dynamically-populating-fields)**
