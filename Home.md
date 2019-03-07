@@ -26,9 +26,9 @@ There are 3 ways to provide authentication:
 
 ## Stream
 
-<h3>Inputs</h3>
-      <dl class="message-properties">
-        <dt>credentials <span class="property-type">config node</span></dt>
+###Inputs
+<dl class="message-properties">
+<dt>credentials <span class="property-type">config node</span></dt>
         <dd> your reddit credentials.</dd>
         <dt class="optional">name <span class="property-type">string</span></dt>
         <dd> the name of this node.</dd>
