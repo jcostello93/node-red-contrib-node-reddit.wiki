@@ -80,8 +80,9 @@ or node-RED is shutdown.
 </p>
 
 ## Get
+Get submissions, comments, or personal messages from a subreddit, user, your inbox or the listing’s id, according to its configuration.
 
-<h3>Inputs</h3>
+### Inputs
 <dl class="message-properties">
 <dt>type
 </dt>
@@ -147,6 +148,7 @@ If set to <code>false</code>, the limit option will determine the number of list
 </p>
 
 ## Create
+Create a new Reddit submission or PM.
 
 ### Inputs
 <dl class="message-properties">
@@ -201,6 +203,8 @@ used for the display name if <code>name</code> is left empty.
 <p>For example, if the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.</p>
 
 ## Reply
+Reply to Reddit submissions, comments, or PMs
+
 ### Inputs
 <dl class="message-properties">
 <dt>type
@@ -234,6 +238,7 @@ used for the display name if <code>name</code> is left empty.
 
 
 ## Search
+Perform a Reddit search query in a subreddit.
 
 ### Inputs
 <dl class="message-properties">
@@ -287,6 +292,7 @@ used for the display name if <code>name</code> is left empty.
 
 
 ## Edit
+Edit a Reddit submission or comment.
 
 ### Inputs
 <dl class="message-properties">
@@ -322,6 +328,7 @@ used for the display name if <code>name</code> is left empty.
 <p>For example, if the target <code>content_id</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>content_id</code> field.</p>
 
 ## Delete
+Delete a Reddit submission, comment, or PM.
 
 ### Inputs
 <dl class="message-properties">
@@ -355,6 +362,8 @@ used for the display name if <code>name</code> is left empty.
 </dl>
 
 ## React
+Save/unsave and/or vote/unvote on Reddit content.
+
 ### Inputs
 <dl class="message-properties">
 <dt>content_id
