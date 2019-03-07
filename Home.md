@@ -44,6 +44,18 @@ There are 3 ways to provide authentication:
 <dd> the length of time to stream in seconds.</dd>
 </dl>
 
+### Outputs
+        1. Standard output
+          <dl class="message-properties">
+            <dt>payload 
+            <dd> details of the comment, submission, or PM.</dd>
+          </dl>
+        2. Standard error
+          <dl class="message-properties">
+            <dt>payload 
+            <dd>the standard error of the command.</dd>
+           </dl>
+
 ## Get
 
 ## Create
