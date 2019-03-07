@@ -104,16 +104,79 @@ or node-RED is shutdown.
 <dd> an upper bound for replies in the comment tree</dd>
 </dl>
 
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>payload 
+<dd> details of the comment, submission, or PM.</dd>
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
+
 ## Create
 
 ## Reply
 
 ## Search
 
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>payload 
+<dd> details of the comment, submission, or PM.</dd>
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
+
 ## Edit
+
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>payload 
+<dd> details of the edited comment, submission, or PM.</dd>
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
 
 ## Delete
 
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>none
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
+
 ## React
+
+### Outputs
+#### Standard output
+<dl class="message-properties">
+<dt>none 
+</dl>
+
+#### Standard error
+<dl class="message-properties">
+<dt>payload 
+<dd>the standard error of the command.</dd>
+</dl>
 
 
