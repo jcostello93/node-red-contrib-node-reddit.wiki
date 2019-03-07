@@ -1,5 +1,7 @@
 Welcome to the node-red-contrib-node-reddit wiki!
 
+![nodes](/screenshots/nodes.png?raw=true "nodes")
+
 #### Table of Contents 
 **[Nodes](#nodes)**
 1. [Config](#config)  
