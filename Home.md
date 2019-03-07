@@ -63,11 +63,14 @@ There are 3 ways to provide authentication:
 </dl>
 
 ### Details
+#### Prefixes
 <p>Exclude the "r/" when entering your <code>subreddit</code>. "r/<code>subreddit</code>" will be 
 used for the display name if <code>name</code> is left empty.
 </p>
 <p>"u/<code>credentials.username</code>" will be used for the display name if <code>name</code> is left empty.
 </p>
+
+#### Timeout
 <p>The <code>timeout</code> will stop the stream after the desired number of seconds.
 If left blank, the stream will continue until the node is deleted from the flow, an error is thrown,
 or node-RED is shutdown.
@@ -182,15 +185,17 @@ If set to <code>false</code>, the limit option will determine the number of list
 </dl>
 
 ### Details
+#### Prefixes
 <p>Exclude the "r/" when entering your <code>subreddit</code>. "r/<code>subreddit</code>" will be 
 used for the display name if <code>name</code> is left empty.
 </p>
 <p>Exclude the "u/" when entering your <code>recipient</code>. "u/<code>recipient</code>" will be
 used for the display name if <code>name</code> is left empty.
 </p>
-<p>
-Properties can also be set using mustache syntax of the <code>msg.payload</code>. 
-</p>
+
+#### Populating fields
+<p>All text input properties may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.</p>
+<p>For example, if the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.</p>
 
 ## Reply
 
