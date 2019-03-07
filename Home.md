@@ -150,20 +150,16 @@ If set to <code>false</code>, the limit option will determine the number of list
 <dd> the name of this node.</dd>
 <dt>type 
 <dd> choose self-, link-,  or cross-post, or PM.</dd>
-<hr>
-&nbsp;<b>For Submissions:</b>
 <dt>subreddit 
 <dd> the subreddit to submit to.</dd>
 <dt>title 
 <dd> the title of the submission.</dd>
-<dt>  - text 
-<dd>     the text of a self-post.</dd>
-<dt>  - url 
-<dd>     the url of a link-post.</dd>
-<dt>  - original 
-<dd>     the original listing name for a cross-post.</dd>
-<hr>
-<b>For PMs:</b>
+<dt>text 
+<dd> the text of a self-post.</dd>
+<dt>url 
+<dd> the url of a link-post.</dd>
+<dt>original 
+<dd> the original listing name for a cross-post.</dd>
 <dt>recipient 
 <dd> the recipient of the PM.</dd>
 <dt>subject 
