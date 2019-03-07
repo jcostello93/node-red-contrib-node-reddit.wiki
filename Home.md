@@ -67,7 +67,42 @@ used for the display name if <code>name</code> is left empty.
 If left blank, the stream will continue until the node is deleted from the flow, an error is thrown,
 or node-RED is shutdown.
 </p>
+
 ## Get
+
+<h3>Inputs</h3>
+<dl class="message-properties">
+<dt>type
+</dt>
+<dd> the type of content to be retrieved </dd>
+<dt>source 
+</dt>
+<dd> the source of the content</dd>
+<dt class="optional">subreddit 
+</dt>
+<dd> the subreddit from which submissions or comments will be retrieved</dd>
+<dt class="optional">user 
+</dt>
+<dd> the user who submitted the submissions or comments</dd>
+<dt class="optional">content_id 
+</dt>
+<dd> the id of the listing to be retrieved</dd>
+<dt class="optional">sort 
+</dt>
+<dd> the sorting method for the Reddit content</dd>
+<dt class="optional">time 
+</dt>
+<dd> the time range for the Reddit content</dd>
+<dt class="optional">fetch_all
+</dt>
+<dd> the option to retrieve all possible content</dd>
+<dt class="optional">limit
+</dt>
+<dd> the number of listings to be retrieved</dd>
+<dt class="optional">depth
+</dt>
+<dd> an upper bound for replies in the comment tree</dd>
+</dl>
 
 ## Create
 
