@@ -18,6 +18,8 @@ Welcome to the node-red-contrib-node-reddit wiki!
 
 **[Dynamically populating fields](#dynamically-populating-fields)**
 
+**[Contributors](#contributors)**
+
 **[References](#references)**
 
 # Nodes
@@ -399,6 +401,11 @@ Save/unsave and/or vote/unvote on Reddit content.
 For all nodes other than config and stream, all text fields may be hardcoded via text or dynamically populated via mustache syntax relative to the incoming msg object.
 
 For example, let's say you're getting hot submissions from a subreddit using the get node. If the target <code>subreddit</code> is located in <code>msg.payload.target</code>, then you can fill in <code>{{payload.target}}</code> in the <code>subreddit</code> field.
+
+# Contributors
+* [John Costello](mailto:jcostello93@gmail.com)
+* William Sabbatini 
+* Lucy Song 
 
 # References
 * [Reddit API docs](https://www.reddit.com/dev/api/)
