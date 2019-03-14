@@ -42,19 +42,16 @@ Stream submissions and comments from a subreddit or PMs from your inbox.
 
 ### Inputs
 <dl class="message-properties">
-<dt>credentials 
-<dd> your reddit credentials.</dd>
-<dt class="optional">name 
-<dd> the name of this node.</dd>
-<dt>stream 
+<dt>stream <span class="property-type">selection</span></dt>
 <dd> choose comments, submissions, or PMs.</dd>
-<dt>subreddit 
+<dt>subreddit <span class="property-type">string</span></dt>
 <dd> the subreddit to stream (unused for PMs).</dd>
-<dt>filter 
+<dt>filter <span class="property-type">selection</span></dt>
 <dd> choose which type of messages to stream from Inbox</dd>
-<dt class="optional">mark as read 
-<dd> option to mark incoming PMs as read</dd>
-<dt class="optional">timeout 
+<dt class="optional">mark as read <span class="property-type">checkbox</span></dt>
+<dt class="optional">polltime <span class="property-type">number</span></dt>
+<dd> the refresh rate in seconds.</dd>
+<dt class="optional">timeout <span class="property-type">number</span></dt>
 <dd> the length of time to stream in seconds.</dd>
 </dl>
 
@@ -77,6 +74,12 @@ Stream submissions and comments from a subreddit or PMs from your inbox.
 used for the display name if <code>name</code> is left empty.
 </p>
 <p>"u/<code>credentials.username</code>" will be used for the display name if <code>name</code> is left empty.
+</p>
+
+#### Polltime
+<p>The <code>polltime</code> is the number of seconds (between 2 and 3600) that the stream polls for updates.
+Reddit enforces a ratelimit of 30 polls per minute. If your stream continues to hit the ratelimit, consider
+increasing the <code>polltime</code>.
 </p>
 
 #### Timeout
@@ -158,10 +161,6 @@ Create a new Reddit submission or PM.
 
 ### Inputs
 <dl class="message-properties">
-<dt>credentials
-<dd> your reddit credentials.</dd>
-<dt class="optional">name 
-<dd> the name of this node.</dd>
 <dt>type 
 <dd> choose self-, link-,  or cross-post, or PM.</dd>
 <dt>subreddit 
